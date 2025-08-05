@@ -1,0 +1,144 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: wheat;
+    color: #2F4858;
+    position: relative; 
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.main-container {
+    padding-top: 70px; 
+}
+
+h1, .instructions{
+    margin: auto;
+    text-align: center;
+}
+
+.parent{
+    margin: 10px auto;
+    border: 2px solid gold;
+    height: 450px;
+    width: 450px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.square{
+    height: 150px;
+    width: 150px;
+    font-size: 100px ;
+    border: 2px solid gold;
+    text-align: center;
+    line-height: 150px;
+    cursor: pointer
+}
+
+.square:hover{
+    background-color: aqua;
+}
+
+.start, .restart {
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 160px;
+    height: 60px;
+    background: linear-gradient(135deg, #28a745, #218838);
+    font-size: 1.4rem;
+    color: #fff;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.start:hover, .restart:hover {
+    background: linear-gradient(135deg, #218838, #1e7e34);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+.restart {
+    display: none;
+}
+
+.win{
+    background-color: lightgreen;
+    font-weight: bold;
+}
+
+.square.win:hover{
+    background-color: lightgreen;
+}
+
+.score {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    z-index: 1000;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    background-color: green;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 150px;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+    .parent {
+        width: 300px;
+        height: 300px;
+    }
+    .square {
+        width: 100px;
+        height: 100px;
+        font-size: 60px;
+        line-height: 100px;
+    }
+    .start, .restart {
+        width: 140px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+    .score {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+    .instructions {
+        font-size: 0.95rem;
+    }
+    .parent {
+        width: 240px;
+        height: 240px;
+    }
+    .square {
+        width: 80px;
+        height: 80px;
+        font-size: 40px;
+        line-height: 80px;
+    }
+    .start, .restart {
+        width: 120px;
+        height: 45px;
+        font-size: 1rem;
+    }
+    .score {
+        top: 10px;
+        right: 10px;
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+}
